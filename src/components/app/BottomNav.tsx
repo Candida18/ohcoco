@@ -1,11 +1,12 @@
 import { Link } from "@tanstack/react-router";
-import { Home, ShoppingBag, Store, User } from "lucide-react";
+import { Home, MessageCircleHeart, ShoppingBag, Store, User } from "lucide-react";
 
 import { useStore } from "@/lib/store";
 
 const items = [
   { to: "/home", label: "Home", icon: Home },
   { to: "/shop", label: "Shop", icon: Store },
+  { to: "/chat", label: "Ask", icon: MessageCircleHeart },
   { to: "/cart", label: "Cart", icon: ShoppingBag },
   { to: "/profile", label: "Me", icon: User },
 ] as const;
@@ -22,7 +23,7 @@ export function BottomNav() {
           <Link
             key={to}
             to={to}
-            className="press group relative flex min-w-16 flex-col items-center gap-1 rounded-2xl px-3 py-2 text-[0.68rem] font-semibold tracking-wide text-primary-foreground/60 transition-colors"
+            className="press group relative flex min-w-14 flex-col items-center gap-1 rounded-2xl px-2 py-2 text-[0.68rem] font-semibold tracking-wide text-primary-foreground/60 transition-colors"
             activeProps={{ className: "text-gold" }}
             activeOptions={{ exact: false, includeSearch: false }}
           >

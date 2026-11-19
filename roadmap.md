@@ -5,4 +5,4 @@
 - [x] Use the uploaded product photos for the four flavours
 - [x] Use the Oh! Coco logo from the photos as app branding (+ favicon)
 - [ ] Product details section of the brief (brief was cut off at section 5) — waiting on the rest of the brief
-- [ ] Automated chat helper (chocolate assistant) — waiting on chat history choices
+- [x] Automated chat helper "Ask Coco" (recommend, answer, add to cart, look up orders; one chat saved on the phone)

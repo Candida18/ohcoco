@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+<!-- AGENT-MEMORY:BEGIN -->
+- All shop state (cart, prices, stock, orders, chat) lives in browser localStorage via `src/lib/store.tsx`; there is no backend database. Why: single-shop demo app with no sign-in.
+- The chat helper streams from `src/routes/api/chat.ts` → `src/lib/chat.server.ts`; the browser sends a shop snapshot with each message and applies `add_to_cart` tool results client-side once per toolCallId. Why: the server cannot see the phone's cart/orders.
+- Chat UI is built from installed AI Elements in `src/components/ai-elements/`; customise around them rather than replacing them.
+<!-- AGENT-MEMORY:END -->
